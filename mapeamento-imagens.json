@@ -1,0 +1,370 @@
+{
+  "itens": [
+    {
+      "id": "hossomaki-atum",
+      "item": "Hossomaki de Atum",
+      "preco": 5.0,
+      "imagens": [
+        "imagens/peca-5.webp"
+      ]
+    },
+    {
+      "id": "hossomaki-kani",
+      "item": "Hossomaki de Kani",
+      "preco": 7.5,
+      "imagens": [
+        "imagens/hossomaki-kani.webp"
+      ]
+    },
+    {
+      "id": "uramaki-salmao",
+      "item": "Uramaki Salmão",
+      "preco": 14.9,
+      "imagens": [
+        "imagens/peca-0.webp"
+      ]
+    },
+    {
+      "id": "hot-philadelphia",
+      "item": "Hot Philadelphia Salmão",
+      "preco": 12.5,
+      "imagens": [
+        "imagens/peca-1.webp"
+      ]
+    },
+    {
+      "id": "joe-salmao",
+      "item": "Joe Salmão",
+      "preco": 16.9,
+      "imagens": [
+        "imagens/peca-2.webp"
+      ]
+    },
+    {
+      "id": "joe-picles",
+      "item": "Joe Picles de Cebola",
+      "preco": 17.9,
+      "imagens": [
+        "imagens/joe-picles.webp"
+      ]
+    },
+    {
+      "id": "niguiri-salmao",
+      "item": "Niguiri Salmão",
+      "preco": 14.9,
+      "imagens": [
+        "imagens/peca-3.webp"
+      ]
+    },
+    {
+      "id": "niguiri-atum",
+      "item": "Niguiri Atum",
+      "preco": 13.9,
+      "imagens": [
+        "imagens/niguiri-atum.webp"
+      ]
+    },
+    {
+      "id": "uramaki-camarao",
+      "item": "Uramaki Camarão",
+      "preco": 17.9,
+      "imagens": [
+        "imagens/peca-4.webp"
+      ]
+    },
+    {
+      "id": "uramaki-maracuja",
+      "item": "Uramaki Maracujá",
+      "preco": 15.9,
+      "imagens": [
+        "imagens/uramaki-maracuja.webp"
+      ]
+    },
+    {
+      "id": "uramaki-skin",
+      "item": "Uramaki Skin",
+      "preco": 13.9,
+      "imagens": [
+        "imagens/uramaki-skin.webp"
+      ]
+    },
+    {
+      "id": "hot-camarao",
+      "item": "Hot Camarão",
+      "preco": 16.9,
+      "imagens": [
+        "imagens/hot-camarao.webp"
+      ]
+    },
+    {
+      "id": "sashimi-salmao",
+      "item": "Sashimi Salmão",
+      "preco": 19.9,
+      "imagens": [
+        "imagens/peca-6.webp"
+      ]
+    },
+    {
+      "id": "harumaki",
+      "item": "Harumaki Tradicional",
+      "preco": 12.9,
+      "imagens": [
+        "imagens/harumaki.webp"
+      ]
+    },
+    {
+      "id": "guioza",
+      "item": "Guioza",
+      "preco": 14.9,
+      "imagens": [
+        "imagens/guioza.webp"
+      ]
+    },
+    {
+      "id": "bolinho-salmao",
+      "item": "Bolinho de Salmão",
+      "preco": 13.9,
+      "imagens": [
+        "imagens/bolinho-salmao.webp"
+      ]
+    },
+    {
+      "id": "sunomono",
+      "item": "Sunomono",
+      "preco": 9.9,
+      "imagens": [
+        "imagens/sunomono.webp"
+      ]
+    },
+    {
+      "id": "rolinho-primavera",
+      "item": "Rolinho Primavera",
+      "preco": 10.9,
+      "imagens": [
+        "imagens/rolinho-primavera.webp"
+      ]
+    },
+    {
+      "id": "rolinho-queijo",
+      "item": "Rolinho de Queijo",
+      "preco": 12.9,
+      "imagens": [
+        "imagens/rolinho-queijo.webp"
+      ]
+    },
+    {
+      "id": "rolinho-harumaki",
+      "item": "Harumaki da Casa",
+      "preco": 12.9,
+      "imagens": [
+        "imagens/harumaki.webp"
+      ]
+    },
+    {
+      "id": "rolinho-salmao",
+      "item": "Rolinho Crocante de Salmão",
+      "preco": 14.9,
+      "imagens": [
+        "imagens/bolinho-salmao.webp"
+      ]
+    },
+    {
+      "id": "burger-salmao",
+      "item": "Sushi Burguer Salmão",
+      "preco": 24.9,
+      "imagens": [
+        "imagens/burger-salmao.webp"
+      ]
+    },
+    {
+      "id": "burger-camarao",
+      "item": "Sushi Burguer Camarão",
+      "preco": 27.9,
+      "imagens": [
+        "imagens/burger-camarao.webp"
+      ]
+    },
+    {
+      "id": "burger-mini",
+      "item": "Mini Sushi Burguer",
+      "preco": 29.9,
+      "imagens": [
+        "imagens/burger-salmao.webp"
+      ]
+    },
+    {
+      "id": "burger-casa",
+      "item": "Sushi Burguer da Casa",
+      "preco": 28.9,
+      "imagens": [
+        "imagens/burger-camarao.webp"
+      ]
+    },
+    {
+      "id": "poke-salmao",
+      "item": "Poke Salmão",
+      "preco": 29.9,
+      "imagens": [
+        "imagens/poke-salmao.webp"
+      ]
+    },
+    {
+      "id": "poke-camarao",
+      "item": "Poke Camarão",
+      "preco": 32.9,
+      "imagens": [
+        "imagens/yakisoba-camarao.webp"
+      ]
+    },
+    {
+      "id": "poke-mix",
+      "item": "Poke Mix da Casa",
+      "preco": 34.9,
+      "imagens": [
+        "imagens/bandeja.webp"
+      ]
+    },
+    {
+      "id": "poke-veggie",
+      "item": "Poke Veggie",
+      "preco": 24.9,
+      "imagens": [
+        "imagens/sunomono.webp"
+      ]
+    },
+    {
+      "id": "temaki-salmao",
+      "item": "Temaki Salmão",
+      "preco": 17.0,
+      "imagens": [
+        "imagens/temaki-salmao.webp"
+      ]
+    },
+    {
+      "id": "temaki-hot",
+      "item": "Temaki Hot",
+      "preco": 19.9,
+      "imagens": [
+        "imagens/temaki-hot.webp"
+      ]
+    },
+    {
+      "id": "temaki-camarao",
+      "item": "Temaki Camarão",
+      "preco": 21.9,
+      "imagens": [
+        "imagens/temaki-camarao.webp"
+      ]
+    },
+    {
+      "id": "temaki-turbo",
+      "item": "Temaki Turbo",
+      "preco": 24.9,
+      "imagens": [
+        "imagens/peca-7.webp"
+      ]
+    },
+    {
+      "id": "yakisoba-frango",
+      "item": "Yakisoba de Frango",
+      "preco": 15.0,
+      "imagens": [
+        "imagens/yakisoba-frango.webp"
+      ]
+    },
+    {
+      "id": "yakisoba-camarao",
+      "item": "Yakisoba de Camarão",
+      "preco": 22.9,
+      "imagens": [
+        "imagens/yakisoba-camarao.webp"
+      ]
+    },
+    {
+      "id": "yakisoba-carne",
+      "item": "Yakisoba de Carne",
+      "preco": 18.9,
+      "imagens": [
+        "imagens/yakisoba-frango.webp"
+      ]
+    },
+    {
+      "id": "yakisoba-legumes",
+      "item": "Yakisoba de Legumes",
+      "preco": 15.0,
+      "imagens": [
+        "imagens/yakisoba-camarao.webp"
+      ]
+    },
+    {
+      "id": "refri-lata",
+      "item": "Refrigerante Lata",
+      "preco": 6.0,
+      "imagens": [
+        "imagens/refri-lata.webp"
+      ]
+    },
+    {
+      "id": "suco-laranja",
+      "item": "Suco de Laranja",
+      "preco": 9.0,
+      "imagens": [
+        "imagens/suco-laranja.webp"
+      ]
+    },
+    {
+      "id": "cha-gelado",
+      "item": "Chá Gelado",
+      "preco": 8.0,
+      "imagens": [
+        "imagens/cha-gelado.webp"
+      ]
+    },
+    {
+      "id": "agua",
+      "item": "Água Mineral",
+      "preco": 4.0,
+      "imagens": [
+        "imagens/agua.webp"
+      ]
+    }
+  ],
+  "total_itens_com_imagem": 41,
+  "total_arquivos_imagens": 34,
+  "arquivos": [
+    "imagens/agua.webp",
+    "imagens/bandeja.webp",
+    "imagens/bolinho-salmao.webp",
+    "imagens/burger-camarao.webp",
+    "imagens/burger-salmao.webp",
+    "imagens/cha-gelado.webp",
+    "imagens/guioza.webp",
+    "imagens/harumaki.webp",
+    "imagens/hossomaki-kani.webp",
+    "imagens/hot-camarao.webp",
+    "imagens/joe-picles.webp",
+    "imagens/logo.svg",
+    "imagens/niguiri-atum.webp",
+    "imagens/peca-0.webp",
+    "imagens/peca-1.webp",
+    "imagens/peca-2.webp",
+    "imagens/peca-3.webp",
+    "imagens/peca-4.webp",
+    "imagens/peca-5.webp",
+    "imagens/peca-6.webp",
+    "imagens/peca-7.webp",
+    "imagens/poke-salmao.webp",
+    "imagens/refri-lata.webp",
+    "imagens/rolinho-primavera.webp",
+    "imagens/rolinho-queijo.webp",
+    "imagens/suco-laranja.webp",
+    "imagens/sunomono.webp",
+    "imagens/temaki-camarao.webp",
+    "imagens/temaki-hot.webp",
+    "imagens/temaki-salmao.webp",
+    "imagens/uramaki-maracuja.webp",
+    "imagens/uramaki-skin.webp",
+    "imagens/yakisoba-camarao.webp",
+    "imagens/yakisoba-frango.webp"
+  ]
+}
