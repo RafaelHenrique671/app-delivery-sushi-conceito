@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="SUSHI HOUSE">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="KURO SUSHI">
   <circle cx="200" cy="200" r="192" fill="#111111"/>
   <circle cx="200" cy="200" r="178" fill="none" stroke="#e4572e" stroke-width="6"/>
-  <text x="200" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="44" letter-spacing="3" fill="#ffffff">SUSHI</text>
-  <text x="200" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="10" fill="#e4572e">HOUSE</text>
+  <text x="200" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="44" letter-spacing="3" fill="#ffffff">KURO</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="10" fill="#e4572e">SUSHI</text>
 </svg>

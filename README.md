@@ -1,8 +1,8 @@
-# Amor in Sushi — App de pedidos
+# Kuro Sushi Lab — App de pedidos
 
 Web app de pedidos para restaurante japonês, com destaque para o monte-seu-combo.
 
-> Prévia de app de pedidos montada para apresentação à Amor in Sushi (Mata Escura, Salvador). A loja ainda não adotou esta página.
+> Prévia de app de pedidos montada para apresentação à Kuro Sushi Lab (Bairro Modelo, modelo demo). A loja ainda não adotou esta página.
 
 ## Stack
 HTML, CSS e JavaScript puro em página única, mobile-first, sem backend.
